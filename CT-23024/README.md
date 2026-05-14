@@ -241,11 +241,6 @@ node server/index.js
 - Support offline storage or local history
 - Improve prompt engineering for more accurate summaries
 
-## Authors
-
-- CT-23005 Rania Imran
-- CT-23007 Javeria Ziad
-- CT-23024 Fatima Khan
 
 ---
 
